@@ -20,12 +20,17 @@
 
 ---
 
+> **About this copy.** AI Swarm is Team SE7EN's winning project at Hack Summit 7.0
+> (AI & Automation track), built by Tanmay Singh, Panshul Arora and Aarati Deshmukh.
+> The original repository is [tannnmayy/AI-Swarm](https://github.com/tannnmayy/AI-Swarm).
+> This copy keeps the full commit history, with every commit under its real author.
+
 One large language model, cut into contiguous slices, one slice per device. Open a
 link in a browser tab and your phone or laptop becomes one stage of a model far
 bigger than it could ever hold. Tokens pass between devices peer-to-peer over
 WebRTC. The answer appears on every screen.
 
-**Team SE7EN** · Hack Summit 7.0 · AI & Automation track · Tanmay Singh · Panshul Arora · Aaarati Deshmukh
+**Team SE7EN** · Hack Summit 7.0 · AI & Automation track · Tanmay Singh · Panshul Arora · Aarati Deshmukh
 
 ## What this actually is
 
